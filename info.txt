@@ -1,0 +1,1 @@
+WeatherApp-Py project: A simple weather app using OpenWeatherMap API (Tkinter GUI + CLI).
